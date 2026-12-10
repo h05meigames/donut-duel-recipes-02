@@ -14,7 +14,23 @@
 # v1 — angle: brown-butter pandan donuts with a gula melaka glaze:
 # Southeast-Asian twist, real ratios (250g flour / 7g yeast / 120ml milk /
 # 1 egg / 30g fat), two rises, fry at 175C, brown butter made in the pan
-# (step 1), oil depth 5cm + bread-cube test (step 5).
+# (step 1), oil depth 5cm + bread-cube test (step 5). 898 characters.
+#   v1 had TWO real defects a beginner would trip on, found on review
+#   after the v1 test run (898 chars, byte-identical, gate OK):
+#   (1) step 4 said "cut 8 rings" with no ring or hole size — a
+#   first-timer cuts solid discs, or a hole so small it closes up in
+#   the 20-min rest and the fry, so the "rings" come out as balls
+#   with raw centres; (2) step 7 said "dip donuts straight from the
+#   fryer while still hot" — a hot donut melts the gula melaka glaze
+#   so it slides off instead of coating, and the coconut will not
+#   stick; the glaze can never set on a 175C-fresh donut.
+#
+# REVISED v2 — fixes both defects:
+#   (1) step 4 now sizes the rings: 8cm cutter, 2.5cm hole;
+#   (2) step 5 drains 2 min then cools 5 min until just warm, and
+#   step 7 dips WARM donuts, glaze setting in 2 min. Kept from v1:
+#   the pandan + gula melaka pairing, the exact amounts, the two
+#   rises, the brown butter made in the pan, the bread-cube test.
 
 import os
 import sys
@@ -29,10 +45,10 @@ Glaze: 80g gula melaka, 2 tbsp hot water, 1 tbsp coconut cream, pinch of salt; t
 1. Melt 35g butter over medium heat 3-4 min until amber and nutty-smelling; cool 5 min.
 2. Whisk flour, yeast, sugar, salt. Add milk, egg, pandan and brown butter; knead 8 min until smooth and stretchy.
 3. Cover; rise 60 min until doubled.
-4. Roll to 1.5cm; cut 8 rings. Rest 20 min.
-5. Heat 5cm oil to 175°C (a bread cube browns in 30 sec). Fry 60-75 sec per side until deep gold; drain 2 min.
+4. Roll to 1.5cm; cut 8 rings (8cm cutter, 2.5cm hole). Rest 20 min.
+5. Heat 5cm oil to 175°C (a bread cube browns in 30 sec). Fry 60-75 sec per side until deep gold; drain 2 min, then cool 5 min until just warm.
 6. Melt gula melaka with water 2 min; stir in coconut cream and salt.
-7. Dip donuts straight from the fryer while still hot; sprinkle coconut. Serve within 2 hours.
+7. Dip warm donuts; glaze sets in 2 min; sprinkle coconut. Serve within 2 hours.
 """
 
 
